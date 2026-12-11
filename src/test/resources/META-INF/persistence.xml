@@ -1,0 +1,32 @@
+<persistence xmlns="https://jakarta.ee/xml/ns/persistence" version="3.2">
+	<persistence-unit name="nabu-oidc-test" transaction-type="RESOURCE_LOCAL">
+		<provider>org.hibernate.jpa.HibernatePersistenceProvider</provider>
+		<class>be.nabu.authn.persistence.Realm</class>
+		<class>be.nabu.authn.persistence.Policy</class>
+		<class>be.nabu.authn.persistence.PolicyRule</class>
+		<class>be.nabu.authn.persistence.PolicyRulePath</class>
+		<class>be.nabu.authn.persistence.PolicyRulePathRequirement</class>
+		<class>be.nabu.authn.persistence.PolicyRequirementProvider</class>
+		<class>be.nabu.authn.persistence.Subject</class>
+		<class>be.nabu.authn.persistence.ContactType</class>
+		<class>be.nabu.authn.persistence.SubjectContact</class>
+		<class>be.nabu.authn.persistence.SubjectContactPhone</class>
+		<class>be.nabu.authn.persistence.SubjectContactEmail</class>
+		<class>be.nabu.authn.persistence.SubjectIdentifier</class>
+		<class>be.nabu.authn.persistence.AuthenticationProvider</class>
+		<class>be.nabu.authn.persistence.SubjectCredential</class>
+		<class>be.nabu.authn.persistence.SubjectCredentialPassword</class>
+		<class>be.nabu.authn.persistence.OidcIdentity</class>
+		<class>be.nabu.authn.persistence.Device</class>
+		<class>be.nabu.authn.persistence.SubjectDevice</class>
+		<class>be.nabu.authn.persistence.SubjectAuthentication</class>
+		<class>be.nabu.authn.persistence.Oauth2Authorization</class>
+		<class>be.nabu.authn.persistence.SubjectAuthenticationProof</class>
+		<class>be.nabu.authn.persistence.PolicyEvaluation</class>
+		<class>be.nabu.authn.persistence.PolicyEvaluationMatch</class>
+		<class>be.nabu.authn.persistence.SubjectToken</class>
+		<class>be.nabu.authn.persistence.PasswordReset</class>
+		<class>be.nabu.authn.persistence.RecoveryEnrollment</class>
+		<exclude-unlisted-classes>true</exclude-unlisted-classes>
+	</persistence-unit>
+</persistence>

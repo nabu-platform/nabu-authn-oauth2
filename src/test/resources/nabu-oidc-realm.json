@@ -1,0 +1,32 @@
+{
+	"realm": "nabu-oidc-fixture",
+	"enabled": true,
+	"sslRequired": "all",
+	"clients": [
+		{
+			"clientId": "nabu-fixture",
+			"protocol": "openid-connect",
+			"publicClient": false,
+			"secret": "disposable-oidc-client-secret",
+			"standardFlowEnabled": true,
+			"directAccessGrantsEnabled": false,
+			"serviceAccountsEnabled": false,
+			"redirectUris": ["https://nabu.example.test/oidc-return"],
+			"defaultClientScopes": ["basic", "profile"],
+			"optionalClientScopes": [],
+			"attributes": {"pkce.code.challenge.method": "S256", "id.token.signed.response.alg": "RS256"}
+		}
+	],
+	"users": [
+		{
+			"id": "54d66988-5570-4b6a-9492-de8c80bb2669",
+			"username": "fixture-user",
+			"firstName": "Fixture",
+			"lastName": "User",
+			"email": "fixture@example.test",
+			"emailVerified": true,
+			"enabled": true,
+			"credentials": [{"type": "password", "value": "disposable-browser-password", "temporary": false}]
+		}
+	]
+}
